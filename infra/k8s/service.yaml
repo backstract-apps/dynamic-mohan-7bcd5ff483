@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dynamic-mohan-7bcd5ff483-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: dynamic-mohan-7bcd5ff483
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
